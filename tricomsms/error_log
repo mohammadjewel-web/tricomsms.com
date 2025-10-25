@@ -1,0 +1,5 @@
+[22-May-2023 09:49:38 UTC] PHP Warning:  require(/home/tricomsms/public_html/sms_marketing/public/index.php): Failed to open stream: No such file or directory in /home/tricomsms/public_html/index.php on line 3
+[22-May-2023 09:49:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tricomsms/public_html/sms_marketing/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/tricomsms/public_html/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/tricomsms/public_html/index.php on line 3
